@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Template - Automore</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for custom typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles to match the template's aesthetic */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .font-serif-display {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+        }
+        .main-container {
+            max-width: 8.5in;
+            min-height: 11in;
+            margin: 2rem auto;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .brand-color {
+            color: #6366f1;
+        }
+        .brand-bg {
+            background-color: #6366f1;
+        }
+        .brand-border {
+            border-color: #6366f1;
+        }
+        /* Style for nested lists in the description */
+        .description-list ul {
+            list-style-position: inside;
+            padding-left: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .description-list li {
+            font-size: 0.8rem;
+            color: #4b5563; /* gray-600 */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <!-- Main container for the quote -->
+    <div class="main-container bg-white p-8 sm:p-12 text-gray-800">
+        
+        <!-- Header Section -->
+        <header class="flex justify-between items-start mb-12">
+            <div class="text-lg font-bold">Automore</div>
+            <div class="text-lg font-bold text-right">Automore</div>
+        </header>
+
+        <!-- Title Section -->
+        <div class="text-center mb-12">
+            <h1 class="font-serif-display text-7xl sm:text-8xl font-bold uppercase tracking-wider flex items-center justify-center brand-color">
+                Quote
+                <!-- Arrow icon SVG -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 sm:h-16 sm:w-16 ml-4" fill="none" viewBox="0, 0, 24, 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+            </h1>
+        </div>
+
+        <!-- Quote Info and From/To Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <!-- From Section -->
+            <div class="border-2 brand-border rounded-xl p-4">
+                <h2 class="font-bold text-sm mb-2">Quote From</h2>
+                <p class="font-bold text-lg">Automore</p>
+                <p class="text-sm">138 Langeberg Street, George,</p>
+                <p class="text-sm">Western Cape</p>
+            </div>
+            <!-- Quote Info Section -->
+            <div class="brand-bg text-white rounded-xl p-4 flex flex-col justify-center">
+                <h2 class="font-bold text-lg mb-2">Quote Info</h2>
+                 <div class="flex justify-between text-sm">
+                    <span>Quote Number:</span>
+                    <span>030</span>
+                </div>
+                <div class="flex justify-between text-sm">
+                    <span>Quote Date:</span>
+                    <span>18 August 2025</span>
+                </div>
+                <div class="flex justify-between text-sm">
+                    <span>Valid Until:</span>
+                    <span>17 September 2025</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Line Items Table -->
+        <div class="mb-12">
+            <table class="w-full text-left">
+                <thead>
+                    <tr class="border-b-2 brand-border">
+                        <th class="pb-2 font-bold text-sm uppercase">Item Description</th>
+                        <th class="pb-2 font-bold text-sm uppercase text-right">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- ONCE-OFF FEES -->
+                    <tr>
+                        <td colspan="2" class="pt-6 pb-2 font-bold text-gray-500 uppercase">Once-Off & Project Fees</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <p class="font-bold">Website Development & Design</p>
+                            <div class="description-list">
+                                <p class="text-sm mt-1 text-gray-600">A comprehensive package to build and launch your online presence.</p>
+                                <ul>
+                                    <li><b>Content & Strategy:</b> Copywriting for landing page content.</li>
+                                    <li><b>Technical Features:</b> Contact form, social media links, speed optimization, mobile testing.</li>
+                                    <li><b>Design Elements:</b> Custom web layout, animated design elements, cohesive web flow with custom graphics, and stock photo licensing.</li>
+                                    <li><b>Legal & Compliance:</b> Privacy policy, terms of service, cookie consent (GDPR/POPIA).</li>
+                                </ul>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R6,000.00</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <p class="font-bold">Domain & Host setup</p>
+                             <div class="description-list">
+                               <p class="text-sm mt-1 text-gray-600">Securing your domain name and setting up reliable web hosting.</p>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R2,000.00</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <p class="font-bold">SEO Optimisation</p>
+                            <div class="description-list">
+                               <p class="text-sm mt-1 text-gray-600">Improving your website's visibility on search engines to attract more visitors.</p>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R4,000.00</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <p class="font-bold">12-Month Retainer Service Plan</p>
+                            <div class="description-list">
+                               <p class="text-sm mt-1 text-gray-600">Ongoing service and maintenance. Additions and adjustments will be billed separately at R250 p/h.</p>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R12,000.00</td>
+                    </tr>
+                    <!-- TOTAL -->
+                    <tr class="border-b-2 brand-border">
+                        <td class="py-4 text-left font-bold text-lg">Total Project Cost:</td>
+                        <td class="py-4 text-right font-bold text-lg">R24,000.00</td>
+                    </tr>
+
+                    <!-- OPTIONAL & RECURRING -->
+                     <tr>
+                        <td colspan="2" class="pt-10 pb-2 font-bold text-gray-500 uppercase">Optional Add-ons</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <div class="flex items-start">
+                                <input type="checkbox" class="mt-1 mr-3 h-5 w-5 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500">
+                                <div>
+                                    <p class="font-bold">Web Dev Add-ons (optional)</p>
+                                    <div class="description-list">
+                                       <p class="text-sm mt-1 text-gray-600">Includes: Social media profile setup, business email setup, Google Analytics setup.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R3,000.00</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                             <div class="flex items-start">
+                                <input type="checkbox" class="mt-1 mr-3 h-5 w-5 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500">
+                                <div>
+                                    <p class="font-bold">Product/Warehouse Photography (optional)</p>
+                                    <div class="description-list">
+                                       <p class="text-sm mt-1 text-gray-600">Professional photography to showcase your products or facilities.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R3,000.00</td>
+                    </tr>
+                    <tr class="border-b border-gray-200">
+                        <td class="py-4 align-top">
+                            <div class="flex items-start">
+                                <input type="checkbox" class="mt-1 mr-3 h-5 w-5 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500">
+                                <div>
+                                    <p class="font-bold">Website Automation Integration (optional)</p>
+                                    <div class="description-list">
+                                       <p class="text-sm mt-1 text-gray-600">Automate data capture from your website forms into your CRM or other business systems. Includes email notifications, lead capture, and email list integration.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-4 text-right align-top font-medium">R2,000.00 p/m</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Totals and Info Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div>
+                 <!-- This space is intentionally left blank -->
+            </div>
+            <div class="flex flex-col items-end">
+                <!-- Additional Info -->
+                <div class="mt-8 text-right">
+                    <h3 class="font-bold text-lg mb-2">Project Info</h3>
+                    <p class="text-sm">This quote outlines the scope of work for the design and development of your new website. We are excited to partner with you to create a professional and effective online presence that meets your business goals.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="brand-bg text-white rounded-xl p-6 mt-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="font-bold text-lg mb-2">Terms & Conditions</h4>
+                    <p class="text-sm">Quote valid for 30 days. The Total Project Cost reflects the standard project fees including the mandatory 12-month retainer. The final amount will be adjusted based on any additional optional items selected.</p>
+                </div>
+                <div class="flex flex-col justify-between items-end">
+                    <div>
+                        <h4 class="font-bold text-lg">Customer Signature</h4>
+                    </div>
+                    <div class="w-48 mt-8">
+                        <div class="border-t-2 border-white"></div>
+                        <p class="text-center text-sm mt-2">Authorized Sign</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
